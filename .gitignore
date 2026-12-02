@@ -1,0 +1,10 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+secrets.auto.tfvars
+*.tfvars.secret
+secrets.env
+tfplan
+plan.txt
+vms-output.json
